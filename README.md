@@ -22,7 +22,6 @@ python -m playwright install chromium
 ```powershell
 python -m pytest                                      # semua test, tanpa membuka jendela browser
 python -m pytest --headed                             # semua test sambil melihat browser
-python -m pytest tests\test_tugas1.py --headed --slowmo 700  # alur pembelian dengan browser terlihat
 python -m pytest -k beranda                           # hanya test yang namanya memuat "beranda"
 python -m pytest -m smoke                             # hanya test bertanda @pytest.mark.smoke
 ```
